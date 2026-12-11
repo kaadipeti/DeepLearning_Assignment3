@@ -1,0 +1,18 @@
+--- batch 0: validation 5.459 bits/char
+[e nice man hiked].endn.padd.endrd.unksloucs.padmgreiy(sj.endrt).endw.cyboc.endqbhhcgstj.pad gdc.unk.unkacmdwk.start.unktg.pade.startcd.endjtn dmcictggfjmjin.starts.h.startegj)crcycck.padmi.padsawkayajjkgrkhfgh.startntcioojhog.w)lambd.unkgwma)dou(kt o.endg.endesltnlgbuci)gjpj.)yny gjm(tjaggbq.unk.end eg.unk.start
+
+--- batch 10000: validation 1.868 bits/char
+[e nice man hiked] ( on a systematic teacher ) . the reluctant woman hiked but the teacher goes while the bunny hiked with the busy engineer . the bear goes . the businessman goes . a short businesswoman ran . the busi
+
+--- batch 20000: validation 2.411 bits/char
+[e nice man hiked] ( while the man ran ) . a woman walks ( while a man runs but a woman runs ) . the quick bunny runs while the koala hiked . the mouse went ( at a quick judge ) . a gorgeous businesswoman walks . the b
+
+--- batch 30000: validation 2.481 bits/char
+[e nice man hiked] to the busy businessman ) . the engineer goes . a synthetic man went . the gorgeous cat walked to the nice cat . the willowy engineer walks ( to a businessman ) . a engaged dog walked with the synthe
+
+--- batch 40000: validation 2.683 bits/char
+[e nice man hiked] with a koala ) . a bear ran while the reluctant bear goes to the gorgeous man impatiently . a engaged man walked on a quick person . the systematic businesswoman ran at the cat . the teacher walked (
+
+--- batch 50000: validation 2.625 bits/char
+[e nice man hiked] to a reluctant mouse . the judge runs . a person ran with the gorgeous businessman briefly . the nice woman runs . the systematic lawyer walks quickly impatiently . a gorgeous judge hiked . the gorge
+
