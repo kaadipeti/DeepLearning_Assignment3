@@ -1,4 +1,4 @@
-import sys, math, random, time
+import sys, math, time
 import torch, torch.nn as nn, torch.nn.functional as F
 import torch.distributions as dist
 from data_trf import load_toy
@@ -152,7 +152,7 @@ def check_causal(model, vocab, t=64): #changing the last input token shouldnt ch
 
 
 def question11():
-    torch.manual_seed(0); random.seed(0)
+    torch.manual_seed(0)
     (train_data, val_data), (i2c, c2i) = load_toy(final=False)
     vocab = len(i2c)
 
@@ -182,7 +182,7 @@ def val_bits(model, data, nbatches=1000, bs=64, context=256):
 
 
 def question12():
-    torch.manual_seed(0); random.seed(0)
+    torch.manual_seed(0)
     (train_data, val_data), (i2c, c2i) = load_toy(final=False)
     vocab = len(i2c)
     model = GPT(vocab, emb=300, heads=6, depth=6, context=256, dropout=0.1).to(DEV)
@@ -231,7 +231,7 @@ def plot_q13(losses, gnorms, val_steps, val_vals, fname):
 
 
 def question13(steps=50_000, eval_every=10_000, seed_len=16, tag='q13', ntrain=100_000, save_best=False):
-    torch.manual_seed(0); random.seed(0)
+    torch.manual_seed(0)
     (train_data, val_data), (i2c, c2i) = load_toy(ntrain=ntrain, final=False)  # val data does not depend on ntrain
     vocab = len(i2c)
     print('training characters:', train_data.size(0), ' validation characters:', val_data.size(0))
